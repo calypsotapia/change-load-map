@@ -1,0 +1,11 @@
+type,name,date,end,audiences
+change,New travel form,2027-01-25,,Travelers; Department admins
+change,Mobile approvals,2027-02-08,,Approvers
+change,New expense categories,2027-03-01,,Department admins
+change,Card application,2027-03-08,,Travelers
+change,Purchasing sign-in,2027-03-15,,Department admins; Approvers
+change,Budget report redesign,2027-03-22,,Department admins; Budget managers
+change,Fund balance view,2027-04-19,,Faculty; Budget managers
+change,Visitor payments,2027-05-03,,Department admins
+deadline,Grant reports due,2027-04-01,,Department admins; Budget managers
+closed,Spring break,2027-04-05,2027-04-09,

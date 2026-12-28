@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Change Load Map</title>
+<meta name="description" content="See how your planned changes add up for each audience, so you can decide what to move and what to keep. A free planning tool that runs in your browser.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=IM+Fell+DW+Pica&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="in">
+  <h1>Change Load Map</h1>
+  <p class="lead">When you're leading several changes at once, each date can look reasonable by itself. This map shows what those dates add up to for each audience, so you can decide what to move and what to keep. Drag any change to a new date to see the effect.</p>
+</div></header>
+
+<main>
+<section class="in map" aria-label="Changes by audience">
+  <p class="plan" id="plan"></p>
+  <h2 id="finding" aria-live="polite"></h2>
+  <div class="bar"><p id="count"></p><div><button id="reset" type="button" disabled>Restore original dates</button><button id="calm" type="button" class="go" hidden></button></div></div>
+  <div class="scroll"><div id="chart"></div></div>
+  <p class="key"><span><i class="l1"></i>1 recent change</span><span><i class="l2"></i>2</span><span><i class="l3"></i><span id="overkey"></span></span><span><i class="dl"></i>Deadline</span><span><i class="cl"></i>Closed</span></p>
+  <p class="note">Darker shading means a group is still adjusting to more changes. Move a dot with your mouse, your finger or the left and right arrow keys.</p>
+</section>
+
+<section class="in two">
+  <div id="detail" aria-live="polite"></div>
+  <form id="rules">
+    <h2>How much can each group absorb?</h2>
+    <p>These are starting points. The people living with the changes know their capacity best, so set the limits with them.</p>
+    <label for="limit">Changes a group can absorb at one time<input id="limit" type="number" min="1" max="10" inputmode="numeric"></label>
+    <label for="window">Days a group needs to adjust to each one<input id="window" type="number" min="1" max="180" inputmode="numeric"></label>
+    <label for="buffer">Days to keep clear before a deadline<input id="buffer" type="number" min="0" max="90" inputmode="numeric"></label>
+  </form>
+</section>
+
+<section class="own"><div class="in">
+  <h2>Use it with your own plan</h2>
+  <div class="two">
+    <div>
+      <p>Edit the list or open a CSV file. Each line is a change, a deadline or a closure. Separate audiences with a semicolon.</p>
+      <p>Your plan stays in your browser. Nothing is uploaded or saved, so copy the list before you leave.</p>
+      <p>A link you copy contains the whole plan. Anyone who has it can read it, so leave out anything private.</p>
+      <div class="acts"><button type="button" id="copylink">Copy a link to this plan</button><button type="button" id="copycsv">Copy the list</button><label class="file" for="file">Open a CSV file<input id="file" type="file" accept=".csv,text/csv,text/plain"></label></div>
+      <p id="msg" role="status"></p>
+    </div>
+    <div><label for="csv">Your plan</label><textarea id="csv" spellcheck="false" rows="12"></textarea><button type="button" class="go" id="apply">Update the map</button></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="in"><p>This map shows you where changes overlap. It can't tell you why a date was chosen or how big a change feels, so bring it to the people it affects and plan from there.</p><p>Made by <a href="https://github.com/calypsotapia">Calypso Tapia</a>. Free to use and adapt.</p></div></footer>
+<script src="load.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
