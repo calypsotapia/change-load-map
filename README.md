@@ -12,15 +12,17 @@ So this map puts your changes, deadlines and closures in one place and organizes
 
 ## The approach
 
-**Listen.** The people planning a change and the people receiving it see two different pictures. Planners see one launch. Everyone else sees all of the launches together.
+This tool supports one part of a larger process. Here's how I work through a change, and where the map fits.
 
-**Sort.** Before choosing dates, everyone needs the same view of what's coming. So this is simple enough to open in a meeting, with no account and nothing to install.
+**Listen.** Start with the root of the problem. How do the people and systems connect today, and is that working well? The people planning a change see one launch, while the people receiving it see all of the launches together, so listen to both.
 
-**Time it.** The map checks three things: too many changes at once, a change too close to a deadline, and a change during a closure.
+**Sort.** Compare how things work now with how they ideally would, then decide whether the ideal can be built within your constraints. The map helps with the "now" by putting every planned change in one view.
 
-**Equip.** Your plan is a plain list that opens in Excel. You can adjust the limits, use your own dates and share the result with a link. The rules are written out below, so you can explain every warning.
+**Time it.** Organizations already run on a timeline, so a new system has to fit the calendar, the people and the time they have. The map checks for too many changes at once, a change too close to a deadline and a change during a closure. The transition still needs clear communication and buy-in, and that part is up to you.
 
-**Check.** A better plan has fewer warnings than the one you started with, without moving the problem to another group. The map shows both numbers.
+**Equip.** Leave people with documentation and a process they can repeat without you. Your plan here is a plain list that opens in Excel, and the rules are written out below, so your team can keep using the map and explain every warning.
+
+**Check.** Define what success looks like on day one, measure along the way and come back to it at the end. The map counts the warnings in your original plan and in your current one, so you can see your progress on timing. Your own measures will tell you whether the change worked.
 
 ## What it checks
 
